@@ -1,2 +1,5 @@
-## Thanks for stopping by! 
-See you next time
+## Coming up on Footnotes:
+Contact
+Discord links
+Resources
+Maybe none of these
