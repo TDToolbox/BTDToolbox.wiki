@@ -6,6 +6,7 @@ The easiest ones are the tower price, upgrade prices & Exp/level requirements.
 ### "Cost" : 650,`
 How much it costs to place down.
 
+
 ### "UpgradePrices" : 
 [
     [ 11, 21, 31, 41 ],
