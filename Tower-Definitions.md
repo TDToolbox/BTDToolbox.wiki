@@ -13,7 +13,9 @@ How much it costs to place down.
 ],
 
 First group is path 1 from tier 1 to tier 4, second is the same but for path 2. (example prices reflect this. Left number is tier, right number is path)
-***
+
+**
+
 `"UpgradeGateway" :
 [
     [ { "Rank" : 0, "XP" : 150 }, { "Rank" : 0, "XP" : 1300 }, { "Rank" : 0, "XP" : 5100 }, { "Rank" : 26, "XP" : 23175 } ],
