@@ -18,11 +18,11 @@ First group is path 1 from tier 1 to tier 4, second is the same but for path 2. 
 
 
 
-`"UpgradeGateway" :
+"UpgradeGateway" :
 [
     [{ "Rank" : 0, "XP" : 150 }, { "Rank" : 0, "XP" : 1300 }, { "Rank" : 0, "XP" : 5100 }, { "Rank" : 26, "XP" : 23175 } ],
     [{ "Rank" : 0, "XP" : 500 }, { "Rank" : 0, "XP" : 2200 }, { "Rank" : 0, "XP" : 8400 }, { "Rank" : 26, "XP" : 36150 } ]
-],`
+],
 
 
 ~under construction~
