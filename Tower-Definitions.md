@@ -14,7 +14,8 @@ How much it costs to place down.
     [ 12, 22, 32, 42 ]
 ],
 
-First group is path 1 from tier 1 to tier 4, second is the same but for path 2. (example prices reflect this. Left number is tier, right number is path)
+First group is path 1
+from tier 1 to tier 4, second is the same but for path 2. (example prices reflect this. Left number is tier, right number is path)
 
 
 
